@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- Background -->
+  <rect width="32" height="32" rx="7" fill="#16a34a"/>
+
+  <!-- Runner: head -->
+  <circle cx="22" cy="6" r="3" fill="white"/>
+
+  <!-- Runner: body (torso leaning forward) -->
+  <line x1="20" y1="9" x2="15" y2="18" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Runner: front arm (swinging forward) -->
+  <line x1="19" y1="12" x2="25" y2="10" stroke="white" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Runner: back arm (swinging back) -->
+  <line x1="17" y1="14" x2="11" y2="16" stroke="white" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Runner: front leg (striding forward) -->
+  <line x1="15" y1="18" x2="22" y2="26" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Runner: back leg (pushing off) -->
+  <line x1="15" y1="18" x2="9" y2="24" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Ground line -->
+  <line x1="4" y1="28.5" x2="28" y2="28.5" stroke="white" stroke-width="1.5" stroke-linecap="round" opacity="0.5"/>
+</svg>
